@@ -1,60 +1,125 @@
 # ONES Agent Skills
 
-Open-source AI skills designed for people and teams who use ONES products.
+Public AI agent skills for ONES.com workflows.
 
-This repository showcases reusable agent skills from ONES, with a focus on practical workflows, clear delivery standards, and product-aware guidance. It is designed as a public-facing skill library for the ONES ecosystem, helping more users understand, adopt, and extend ONES product capabilities with AI.
+This repository currently includes `dev-ones-app`, a spec-backed skill for evaluating, designing, building, and packaging ONES Apps as `.opkx` deliverables.
 
-## About ONES
+It is designed for teams that want AI agents to work with ONES App specifications, ONES Open Platform capabilities, and practical app extension planning.
 
-ONES is a software development management platform for modern teams.
+## Current Skill
 
-- Product website: [ones.com](https://ones.com)
-- Documentation: [docs.ones.com](https://docs.ones.com)
-
-If you are exploring how AI can help teams better understand, use, and extend ONES, this repository is a starting point.
-
-## What This Repository Contains
-
-Each skill in this repository is a self-contained capability package. A skill typically includes:
-
-- A `SKILL.md` file that defines the skill goal, scope, workflow, and operating rules
-- Supporting references, assets, or agent configuration files when needed
-- A dedicated `README.md` in the skill directory for human-readable introduction and usage guidance
-
-Although the repository currently includes one published skill, it is structured to host many more over time.
-
-## Skills
-
-| Skill | Summary | Best For |
+| Skill | What it helps with | Status |
 | --- | --- | --- |
-| [dev&#8209;ones&#8209;app](./dev-ones-app) | Build and deliver ONES Apps based on local ONES App specs, with guidance for evaluation, design, implementation, packaging, and verification. | Teams building ONES plugins, hosted apps, or `.opkx` deliverables |
+| [`dev-ones-app`](./dev-ones-app) | Evaluate, design, build, and package ONES Apps based on local ONES App specifications. | Available |
+
+## What You Can Do Today
+
+Use `dev-ones-app` when you need an AI agent to help with ONES App development tasks, including:
+
+- Evaluate whether a ONES App requirement is supported
+- Map product requirements to ONES Open Platform capabilities
+- Identify required OpenAPI, Hosted API, Events, Extensions, Web SDK, storage, manifest, or runtime capabilities
+- Design implementation plans for frontend, backend, storage, permissions, and verification
+- Build hosted ONES Apps with `ones create`
+- Fetch local app specifications with `ones specs fetch`
+- Package and validate `.opkx` deliverables with `ones build`
 
 ## Quick Start
 
-1. Open a skill directory.
-2. Read the skill's `README.md` for an overview and usage guidance.
-3. Read `SKILL.md` for the exact operating instructions the agent should follow.
-4. Use the referenced ONES product docs on [docs.ones.com](https://docs.ones.com) when you need broader product background.
+1. If you do not have a ONES account, [sign up for free](https://ones.com).
+2. Open [`dev-ones-app`](./dev-ones-app).
+3. Ask your AI agent to use `dev-ones-app` for ONES App requirement evaluation, capability mapping, or `.opkx` delivery.
+4. Use official ONES documentation when you need product or platform background.
 
-## Why This Repository Exists
+## How `dev-ones-app` Works
 
-We want this repository to serve two purposes:
+`dev-ones-app` follows a spec-backed workflow.
 
-- Show how ONES approaches AI-native workflows around its products and platform
-- Provide reusable, high-signal skills that help users and teams get more value from ONES in real scenarios
+Instead of relying on memory or assumptions, it uses local ONES App specifications from `.ones/ones-app-specs` to evaluate requirements, map capabilities, and guide implementation decisions.
 
-In short, this is both a showcase of ONES product capabilities and a practical skill library for real ONES usage scenarios.
+The skill is designed to keep important capability claims traceable to local evidence, such as:
 
-## Contributing
+- OpenAPI specifications
+- Hosted API specifications
+- Event schemas
+- Extension schemas
+- Web SDK guides
+- Manifest and runtime schemas
+- ONES App development guides
 
-Contributions are welcome. New skills should be:
+## Example Prompts
 
-- Clearly scoped
-- Useful in real ONES workflows
-- Easy to understand from the directory `README.md`
-- Grounded in verifiable product behavior and documentation
+You can ask an AI agent to use `dev-ones-app` with prompts such as:
 
-## Learn More
+- Use `dev-ones-app` to evaluate whether this ONES App requirement is supported.
+- Use `dev-ones-app` to map this workflow to ONES Open Platform capabilities.
+- Use `dev-ones-app` to design a hosted ONES App and package it as `.opkx`.
+- Use `dev-ones-app` to check which scopes, events, extensions, or manifest fields are required.
+- Use `dev-ones-app` to plan the frontend, backend, storage, and verification path for this ONES App.
 
-- Product: [ones.com](https://ones.com)
-- Docs: [docs.ones.com](https://docs.ones.com)
+## Related ONES Capabilities
+
+`dev-ones-app` is designed around ONES App and Open Platform capabilities, including:
+
+- ONES Apps
+- `.opkx` packaging
+- ONES OpenAPI
+- Hosted API
+- Events
+- Extensions
+- Web SDK
+- App manifest and runtime configuration
+- Structured data storage and file storage
+
+## About ONES
+
+ONES.com is an enterprise-grade, AI-powered platform for project and knowledge management.
+
+ONES Apps extend ONES.com through Open Platform capabilities such as OpenAPI, Events, Extensions, Web SDK, hosted APIs, storage, and app packaging.
+
+## Future Skill Areas
+
+This repository is structured to host more ONES-related AI agent skills over time.
+
+Future skill areas may include:
+
+- Project and work item reporting
+- Wiki-based delivery summaries
+- Migration planning notes
+- Automation and integration recipes
+- Delivery status and meeting note generation
+
+These areas are listed as future directions and are not covered by the current `dev-ones-app` skill.
+
+## Discussions and Feedback
+
+Questions, feedback, and suggestions are welcome.
+
+Use [GitHub Discussions](https://github.com/ONES-com/agent-skills/discussions) to ask about use cases, share ideas, or suggest future skill areas. If you find a specific issue with an existing skill, open an issue or pull request.
+
+## FAQ
+
+### What is `dev-ones-app`?
+
+`dev-ones-app` is an AI skill for evaluating, designing, implementing, and delivering ONES Apps. It helps agents work from local ONES App specifications and produce spec-backed `.opkx` solutions.
+
+### What is a ONES App?
+
+A ONES App is an extension built for ONES.com. It can use ONES platform capabilities such as OpenAPI, Events, Extensions, Web SDK, hosted APIs, storage, and manifest/runtime configuration.
+
+### What is `.opkx`?
+
+`.opkx` is the packaged deliverable format for ONES Apps. The `dev-ones-app` skill uses `ones build` as the default packaging and validation step.
+
+### Can this skill help with Jira or Atlassian workflow planning?
+
+It can help with capability mapping and app extension planning when a team wants to evaluate whether a workflow can be implemented as a ONES App. It should not be treated as an automatic Jira plugin migration tool.
+
+### Does this skill support on-premises or air-gapped environments?
+
+The skill focuses on ONES App development and packaging. Deployment options depend on the target ONES environment and should be verified with official ONES.com product and deployment documentation.
+
+## Related ONES.com Resources
+
+- Product website: [ones.com](https://ones.com)
+- Documentation: [docs.ones.com](https://docs.ones.com)
