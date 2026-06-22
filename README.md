@@ -2,15 +2,16 @@
 
 Public AI agent skills for ONES.com workflows.
 
-This repository currently includes `dev-ones-app`, a spec-backed skill for evaluating, designing, building, and packaging ONES Apps as `.opkx` deliverables.
+This repository currently includes skills for ONES App development and Reddit-native content drafting.
 
-It is designed for teams that want AI agents to work with ONES App specifications, ONES Open Platform capabilities, and practical app extension planning.
+It is designed for teams that want AI agents to work with ONES App specifications, ONES Open Platform capabilities, practical app extension planning, and community-facing content workflows.
 
-## Current Skill
+## Current Skills
 
 | Skill | What it helps with | Status |
 | --- | --- | --- |
 | [`dev-ones-app`](./dev-ones-app) | Evaluate, design, build, and package ONES Apps based on local ONES App specifications. | Available |
+| [`reddit-post-writing`](./reddit-post-writing) | Turn source material into Reddit-native English discussion posts and one-week posting plans. | Available |
 
 ## What You Can Do Today
 
@@ -24,11 +25,19 @@ Use `dev-ones-app` when you need an AI agent to help with ONES App development t
 - Fetch local app specifications with `ones specs fetch`
 - Package and validate `.opkx` deliverables with `ones build`
 
+Use `reddit-post-writing` when you need an AI agent to help with Reddit content tasks, including:
+
+- Turn transcripts, product notes, or research notes into Reddit-native posts
+- Build a one-week posting plan around one central theme
+- Create 4-5 post angles without turning the source into hidden promotion
+- Draft posts for Jira, Confluence, Atlassian migration, self-hosted, on-prem, air-gapped, project management, wiki, knowledge base, or workflow automation discussions
+- Decide whether a brand or product should appear in the post body, follow-up comments, or not at all
+
 ## Quick Start
 
 1. If you do not have a ONES account, [sign up for free](https://ones.com).
-2. Open [`dev-ones-app`](./dev-ones-app).
-3. Ask your AI agent to use `dev-ones-app` for ONES App requirement evaluation, capability mapping, or `.opkx` delivery.
+2. Open the skill folder that matches your task: [`dev-ones-app`](./dev-ones-app) or [`reddit-post-writing`](./reddit-post-writing).
+3. Ask your AI agent to use that skill for the task.
 4. Use official ONES documentation when you need product or platform background.
 
 ## How `dev-ones-app` Works
@@ -56,6 +65,13 @@ You can ask an AI agent to use `dev-ones-app` with prompts such as:
 - Use `dev-ones-app` to design a hosted ONES App and package it as `.opkx`.
 - Use `dev-ones-app` to check which scopes, events, extensions, or manifest fields are required.
 - Use `dev-ones-app` to plan the frontend, backend, storage, and verification path for this ONES App.
+
+You can ask an AI agent to use `reddit-post-writing` with prompts such as:
+
+- Use `reddit-post-writing` to turn this webinar transcript into 4-5 Reddit-native posts.
+- Use `reddit-post-writing` to create a one-week Reddit posting plan around Jira workflow migration.
+- Use `reddit-post-writing` to rewrite these product notes as problem-led Reddit discussion posts.
+- Use `reddit-post-writing` to decide whether the product should be mentioned in the main post or only in follow-up comments.
 
 ## Related ONES Capabilities
 
@@ -89,7 +105,7 @@ Future skill areas may include:
 - Automation and integration recipes
 - Delivery status and meeting note generation
 
-These areas are listed as future directions and are not covered by the current `dev-ones-app` skill.
+These areas are listed as future directions and are not covered by the current skills unless explicitly described in a skill folder.
 
 ## Discussions and Feedback
 
@@ -102,6 +118,10 @@ Use [GitHub Discussions](https://github.com/ONES-com/agent-skills/discussions) t
 ### What is `dev-ones-app`?
 
 `dev-ones-app` is an AI skill for evaluating, designing, implementing, and delivering ONES Apps. It helps agents work from local ONES App specifications and produce spec-backed `.opkx` solutions.
+
+### What is `reddit-post-writing`?
+
+`reddit-post-writing` is an AI skill for turning source material into Reddit-native English discussion posts. It helps agents extract one central theme, create 4-5 post angles, plan a one-week rhythm, and avoid turning product-heavy source material into hidden promotion.
 
 ### What is a ONES App?
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit Post Writing"
+  short_description: "Draft Reddit-native discussion posts"
+  default_prompt: "Use $reddit-post-writing to turn source material into Reddit-native discussion posts."
